@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baensmm"
+version = "1.0.0"
+description = "Support matrix machine with the bounded asymmetric elastic net loss"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "scikit-learn>=1.0",
+    "osqp>=0.6",
+]
+
+[tool.setuptools.packages.find]
+include = ["baensmm*"]
