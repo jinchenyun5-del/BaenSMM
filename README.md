@@ -118,7 +118,7 @@ acc = clf.score(X_test, y_test)
 
 ## Notes
 
-- Labels must be encoded as `-1` and `+1`; `0` is treated as `-1`.
+- Labels must be encoded as `-1` and `+1`.
 - Every sample is a matrix, so `X` is a three-dimensional array of shape
   `(n_samples, p, q)`; no vectorization is needed.
 - The intercept `b` is not regularized, which is standard for SMM-type models.
